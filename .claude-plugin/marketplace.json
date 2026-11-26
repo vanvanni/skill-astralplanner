@@ -1,0 +1,12 @@
+{
+  "name": "vanvanni-astral-planner",
+  "owner": { "name": "VanVanni" },
+  "description": "Agent skills by VanVanni.",
+  "plugins": [
+    {
+      "name": "astral-planner",
+      "source": "./",
+      "description": "Set up or adopt a multi-component project workspace with shared docs, design, proof-of-concept experiments and shared agent skills."
+    }
+  ]
+}

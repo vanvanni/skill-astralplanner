@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astral Planner"
+  short_description: "Organize multi-repo projects with shared docs and skills"
+  default_prompt: "Use $astral-planner to set up or adopt my project workspace with shared docs, design, experiments and skills."

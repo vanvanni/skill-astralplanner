@@ -1,0 +1,10 @@
+{
+  "name": "astral-planner",
+  "version": "0.1.0",
+  "description": "Set up or adopt a multi-component project workspace with shared docs, design, proof-of-concept experiments and shared agent skills.",
+  "author": { "name": "VanVanni" },
+  "homepage": "https://github.com/vanvanni/skill-astralplanner",
+  "repository": "https://github.com/vanvanni/skill-astralplanner",
+  "license": "MIT",
+  "keywords": ["agent-skills", "workspace", "planning", "multi-repo", "agents-md", "replan"]
+}
